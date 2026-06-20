@@ -1,0 +1,46 @@
+{
+    "_id": "a55ec4fbb7543b30",
+    "name": "Shoha",
+    "type": "feat",
+    "img": "icons/magic/light/explosion-star-glow-yellow.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Requirements</strong> At least 1 stack of <em>Meditation</em> (from @UUID[Compendium.samurai-pf2e.samurai-feats.Item.a823b005879731a0]{Meditate}).</p><p>Expend all Meditation stacks and hurl condensed blade-spirit at one target, dealing slashing damage equal to <strong>2d8 per stack expended</strong>. Three stacks make this a potent ranged finisher.</p><p><strong>Damage:</strong> @Damage[2d8[slashing]]</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 10
+        },
+        "traits": {
+            "value": [
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "action"
+        },
+        "actions": {
+            "value": 1
+        },
+        "prerequisites": {
+            "value": [
+                "@UUID[Compendium.samurai-pf2e.samurai-feats.Item.dab2792bfe81eaf0]{Samurai Dedication}"
+            ]
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": []
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {}
+}

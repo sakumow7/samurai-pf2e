@@ -1,0 +1,53 @@
+{
+    "_id": "df975d869151c7cc",
+    "name": "Eastern Blade Mastery",
+    "type": "feat",
+    "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
+    "system": {
+        "description": {
+            "value": "<p>Your katana practice surpasses your training. If your proficiency with martial weapons is expert or better, you gain the critical specialization effect of the sword group with the katana (target is off-guard to attacks until the start of your next turn), and your Iaijutsu and Hissatsu Strikes treat the katana's deadly trait as one die size larger.</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 14
+        },
+        "traits": {
+            "value": [
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "passive"
+        },
+        "actions": {
+            "value": null
+        },
+        "prerequisites": {
+            "value": [
+                "@UUID[Compendium.samurai-pf2e.samurai-feats.Item.dab2792bfe81eaf0]{Samurai Dedication}"
+            ]
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": [
+            {
+                "key": "CriticalSpecialization",
+                "predicate": [
+                    "item:base:katana"
+                ]
+            }
+        ]
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {}
+}

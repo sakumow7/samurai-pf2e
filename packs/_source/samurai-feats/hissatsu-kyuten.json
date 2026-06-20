@@ -1,0 +1,50 @@
+{
+    "_id": "07bb4fa0c3f6f5f5",
+    "name": "Hissatsu: Kyuten",
+    "type": "feat",
+    "img": "icons/magic/fire/flame-burning-creature-skeleton.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Cost</strong> 4 Kenki.</p><p>Release blade-spirit in a ring. All enemies in a 10-foot emanation take slashing damage (<strong>1d6 per 2 levels</strong>); basic Reflex save vs. your class DC. The area counterpart to @UUID[Compendium.samurai-pf2e.samurai-feats.Item.4a9249615fb606f1]{Hissatsu: Shinten}.</p><p><strong>Damage:</strong> @Damage[(ceil(@actor.level/2))d6[slashing]] &mdash; @Check[type:reflex|dc:resolve(@actor.attributes.classDC.value)|basic:true]</p><p><strong>Kenki:</strong> Spend 4 (adjusted automatically when this is used).</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 6
+        },
+        "traits": {
+            "value": [
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "action"
+        },
+        "actions": {
+            "value": 1
+        },
+        "prerequisites": {
+            "value": [
+                "@UUID[Compendium.samurai-pf2e.samurai-feats.Item.dab2792bfe81eaf0]{Samurai Dedication}"
+            ]
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": []
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {
+        "samurai-pf2e": {
+            "kenki": -4
+        }
+    }
+}

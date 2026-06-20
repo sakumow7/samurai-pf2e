@@ -1,0 +1,51 @@
+{
+    "_id": "152c288ccae80f9e",
+    "name": "Fuga Mastery",
+    "type": "feat",
+    "img": "icons/magic/air/wind-tornado-funnel-blue.webp",
+    "system": {
+        "description": {
+            "value": "<p>You learn the area opener @UUID[Compendium.samurai-pf2e.samurai-class.Item.2dcc9845a1b0b083]{Fuga}, a sweeping cut that begins your routes against groups and builds Kenki like @UUID[Compendium.samurai-pf2e.samurai-class.Item.f22071cbcd7e8f6e]{Hakaze}. Its combo effect also satisfies the requirement of @UUID[Compendium.samurai-pf2e.samurai-class.Item.d5aae00a31dd5d31]{Gekko} and @UUID[Compendium.samurai-pf2e.samurai-class.Item.e9de347a72ee4a8e]{Kasha}, letting your finishers strike the whole cluster.</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 6
+        },
+        "traits": {
+            "value": [
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "passive"
+        },
+        "actions": {
+            "value": null
+        },
+        "prerequisites": {
+            "value": [
+                "@UUID[Compendium.samurai-pf2e.samurai-feats.Item.dab2792bfe81eaf0]{Samurai Dedication}"
+            ]
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": [
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-class.Item.2dcc9845a1b0b083"
+            }
+        ]
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {}
+}

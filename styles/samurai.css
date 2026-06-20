@@ -1,0 +1,19 @@
+/* Samurai (PF2e) — Eastern blade theme: indigo night, blade-silver, sen-gold. */
+.samurai-pf2e-sheet, .window-app .samurai {
+  --sam-night: #141226;
+  --sam-steel: #c9d4e0;
+  --sam-sen: #e8b552;
+  --sam-blood: #b3322f;
+  --sam-jade: #3fb89a;
+}
+.window-app[data-pack*="samurai"] .window-header {
+  background: linear-gradient(90deg, var(--sam-night), #241f3d);
+  color: var(--sam-sen);
+}
+.item[data-trait="samurai"] .item-name,
+.tag.tag_secondary[data-trait="samurai"] {
+  border-color: var(--sam-sen);
+}
+/* Resource pips for Sen on the character sheet, if surfaced. */
+.samurai-sen .resource-value { color: var(--sam-sen); font-weight: 700; }
+.samurai-kenki .resource-value { color: var(--sam-blood); font-weight: 700; }

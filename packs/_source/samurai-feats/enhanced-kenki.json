@@ -1,0 +1,53 @@
+{
+    "_id": "29086460e9b24c8e",
+    "name": "Enhanced Kenki",
+    "type": "feat",
+    "img": "icons/magic/fire/flame-burning-creature-skeleton.webp",
+    "system": {
+        "description": {
+            "value": "<p>Your blade-spirit runs deeper. Your maximum <strong>Kenki increases to 12</strong>, and the first time each round a combo finisher grants Kenki, it grants 1 extra.</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 8
+        },
+        "traits": {
+            "value": [
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "passive"
+        },
+        "actions": {
+            "value": null
+        },
+        "prerequisites": {
+            "value": [
+                "@UUID[Compendium.samurai-pf2e.samurai-feats.Item.dab2792bfe81eaf0]{Samurai Dedication}"
+            ]
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": [
+            {
+                "key": "ActiveEffectLike",
+                "mode": "override",
+                "path": "system.resources.kenki.max",
+                "value": 12
+            }
+        ]
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {}
+}

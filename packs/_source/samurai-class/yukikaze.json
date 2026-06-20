@@ -1,0 +1,48 @@
+{
+    "_id": "a7be126dcd2eae7f",
+    "name": "Yukikaze",
+    "type": "feat",
+    "img": "icons/magic/water/snowflake-ice-blue-white.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Requirements</strong> The <em>Hakaze</em> combo effect.</p><p>A single decisive thrust. Make a katana Strike. <strong>Combo bonus:</strong> on a hit, deal bonus slashing damage (<strong>2d6, +1d6 at 9th, 14th, 19th</strong>), gain 1 Kenki, and <strong>build 1 Sen</strong>. The fastest path to a single Sen.</p><p><strong>Damage:</strong> @Damage[(2+floor((@actor.level-4)/5))d6[slashing]]</p><p><strong>Sen:</strong> Build 1 (adjusted automatically when this is used).</p><p><strong>Kenki:</strong> Gain 1 (adjusted automatically when this is used).</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 4
+        },
+        "traits": {
+            "value": [
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "classfeature",
+        "actionType": {
+            "value": "action"
+        },
+        "actions": {
+            "value": 1
+        },
+        "prerequisites": {
+            "value": []
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": []
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {
+        "samurai-pf2e": {
+            "sen": 1,
+            "kenki": 1
+        }
+    }
+}

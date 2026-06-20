@@ -1,0 +1,56 @@
+{
+    "_id": "4f666afd3e8e4490",
+    "name": "Shifu",
+    "type": "feat",
+    "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Requirements</strong> The <em>Hakaze</em> combo effect.</p><p>Make a katana Strike. <strong>Combo bonus:</strong> on a hit, deal bonus slashing damage (<strong>1d6, +1d6 at 10th and 16th</strong>), gain 1 Kenki, and gain a +10-foot status bonus to Speed for 1 minute (Shifu haste). You gain the <em>Shifu</em> effect, enabling @UUID[Compendium.samurai-pf2e.samurai-class.Item.e9de347a72ee4a8e]{Kasha}.</p><p><strong>Damage:</strong> @Damage[(1+floor((@actor.level-4)/6))d6[slashing]]</p><p><strong>Kenki:</strong> Gain 1 (adjusted automatically when this is used).</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 4
+        },
+        "traits": {
+            "value": [
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "classfeature",
+        "actionType": {
+            "value": "action"
+        },
+        "actions": {
+            "value": 1
+        },
+        "prerequisites": {
+            "value": []
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": [
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-effects.Item.1396297a6b0a4a25"
+            },
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-effects.Item.cb86c3400db5924d"
+            }
+        ]
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {
+        "samurai-pf2e": {
+            "kenki": 1
+        }
+    }
+}

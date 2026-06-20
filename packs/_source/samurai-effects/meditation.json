@@ -1,0 +1,59 @@
+{
+    "_id": "8a3df89fedce0b87",
+    "name": "Meditation",
+    "type": "effect",
+    "img": "icons/magic/perception/third-eye-blue-red.webp",
+    "system": {
+        "description": {
+            "value": "<p>Blade-spirit gathered. Expend with Shoha. Max 3 stacks.</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 1
+        },
+        "traits": {
+            "value": [
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "start": {
+            "value": 0,
+            "initiative": null
+        },
+        "duration": {
+            "value": -1,
+            "unit": "unlimited",
+            "sustained": false,
+            "expiry": null
+        },
+        "tokenIcon": {
+            "show": true
+        },
+        "badge": {
+            "type": "counter",
+            "value": 1,
+            "min": 0,
+            "max": 3
+        },
+        "context": null,
+        "rules": [
+            {
+                "key": "RollOption",
+                "domain": "all",
+                "option": "samurai:meditation"
+            }
+        ]
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {}
+}

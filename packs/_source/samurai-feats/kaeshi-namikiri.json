@@ -1,0 +1,46 @@
+{
+    "_id": "6ce8963efc76c7eb",
+    "name": "Kaeshi: Namikiri",
+    "type": "feat",
+    "img": "icons/magic/air/wind-tornado-funnel-blue.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Requirements</strong> The <em>Ready: Kaeshi</em> effect (from @UUID[Compendium.samurai-pf2e.samurai-feats.Item.e1e2accaea3d2cb2]{Ogi Namikiri}); the effect then ends.</p><p>Echo the wave-cut without spending Sen: repeat @UUID[Compendium.samurai-pf2e.samurai-feats.Item.e1e2accaea3d2cb2]{Ogi Namikiri}'s attack (same line, <strong>+5d8</strong>, basic Reflex save vs. your class DC). The blade's memory strikes twice.</p><p><strong>Damage:</strong> @Damage[5d8[slashing]] &mdash; @Check[type:reflex|dc:resolve(@actor.attributes.classDC.value)|basic:true]</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 12
+        },
+        "traits": {
+            "value": [
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "action"
+        },
+        "actions": {
+            "value": 2
+        },
+        "prerequisites": {
+            "value": [
+                "@UUID[Compendium.samurai-pf2e.samurai-feats.Item.dab2792bfe81eaf0]{Samurai Dedication}"
+            ]
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": []
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {}
+}

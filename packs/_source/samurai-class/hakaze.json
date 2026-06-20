@@ -1,0 +1,52 @@
+{
+    "_id": "f22071cbcd7e8f6e",
+    "name": "Hakaze",
+    "type": "feat",
+    "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Requirements</strong> Wielding a katana.</p><p>The opening cut of every blade-route. Make a katana Strike. On a hit you <strong>gain 1 Kenki</strong> and the <em>Hakaze</em> combo effect, enabling both @UUID[Compendium.samurai-pf2e.samurai-class.Item.83a77f724d42cfdb]{Jinpu} (Kenki route) and @UUID[Compendium.samurai-pf2e.samurai-class.Item.4f666afd3e8e4490]{Shifu} (Sen route) on your next action.</p><p><strong>Kenki:</strong> Gain 1 (adjusted automatically when this is used).</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 2
+        },
+        "traits": {
+            "value": [
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "classfeature",
+        "actionType": {
+            "value": "action"
+        },
+        "actions": {
+            "value": 1
+        },
+        "prerequisites": {
+            "value": []
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": [
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-effects.Item.db2fc502cae6e711"
+            }
+        ]
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {
+        "samurai-pf2e": {
+            "kenki": 1
+        }
+    }
+}

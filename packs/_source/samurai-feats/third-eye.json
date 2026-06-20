@@ -1,0 +1,54 @@
+{
+    "_id": "b433e4723b734869",
+    "name": "Third Eye",
+    "type": "feat",
+    "img": "icons/equipment/shield/heater-steel-worn-grey.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Trigger</strong> You are targeted by an attack or effect.</p><p><strong>Frequency</strong> once per round. You foresee the blow. Gain a +2 circumstance bonus to your AC or to the triggering saving throw. If the attack still hits, <strong>gain 2 Kenki</strong> (Tengentsu's reflexive focus).</p><p><strong>Kenki:</strong> Gain 2 (adjusted automatically when this is used).</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 4
+        },
+        "traits": {
+            "value": [
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "reaction"
+        },
+        "actions": {
+            "value": null
+        },
+        "prerequisites": {
+            "value": [
+                "@UUID[Compendium.samurai-pf2e.samurai-feats.Item.dab2792bfe81eaf0]{Samurai Dedication}"
+            ]
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": [],
+        "frequency": {
+            "max": 1,
+            "per": "round"
+        }
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {
+        "samurai-pf2e": {
+            "kenki": 2
+        }
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "_id": "ac4134d99a05e322",
+    "name": "Meikyo Shisui",
+    "type": "feat",
+    "img": "icons/magic/control/buff-flight-wings-runes-purple.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Frequency</strong> once per minute.</p><p>You clear your mind to a mirror's calm, your blade moving without restraint. Until the end of your next turn, your combo actions (such as @UUID[Compendium.samurai-pf2e.samurai-class.Item.d5aae00a31dd5d31]{Gekko} and @UUID[Compendium.samurai-pf2e.samurai-class.Item.e9de347a72ee4a8e]{Kasha}) ignore their combo-effect requirements and can be used in any order, and the first Sen-building finisher you use during this time builds <strong>2 Sen instead of 1</strong>.</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 8
+        },
+        "traits": {
+            "value": [
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "action"
+        },
+        "actions": {
+            "value": 1
+        },
+        "prerequisites": {
+            "value": [
+                "@UUID[Compendium.samurai-pf2e.samurai-feats.Item.dab2792bfe81eaf0]{Samurai Dedication}"
+            ]
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": [
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-effects.Item.986f0877f114568f"
+            }
+        ],
+        "frequency": {
+            "max": 1,
+            "per": "PT1M"
+        }
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {}
+}

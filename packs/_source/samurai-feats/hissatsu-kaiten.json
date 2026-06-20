@@ -1,0 +1,54 @@
+{
+    "_id": "cd49896e622e0a26",
+    "name": "Hissatsu: Kaiten",
+    "type": "feat",
+    "img": "icons/magic/fire/flame-burning-creature-skeleton.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Cost</strong> 5 Kenki. <strong>Trigger</strong> You begin an @UUID[Compendium.samurai-pf2e.samurai-feats.Item.1b5853928044b494]{Iaijutsu} technique.</p><p><strong>Frequency</strong> once per round. Channel blade-spirit into the cut: the triggering Iaijutsu deals <strong>1 additional damage die</strong> of its type. A classic Kenki-into-burst conversion.</p><p><strong>Kenki:</strong> Spend 5 (adjusted automatically when this is used).</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 8
+        },
+        "traits": {
+            "value": [
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "free"
+        },
+        "actions": {
+            "value": null
+        },
+        "prerequisites": {
+            "value": [
+                "@UUID[Compendium.samurai-pf2e.samurai-feats.Item.dab2792bfe81eaf0]{Samurai Dedication}"
+            ]
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": [],
+        "frequency": {
+            "max": 1,
+            "per": "round"
+        }
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {
+        "samurai-pf2e": {
+            "kenki": -5
+        }
+    }
+}

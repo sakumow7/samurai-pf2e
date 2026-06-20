@@ -1,0 +1,64 @@
+{
+    "_id": "2537bcb531b87c27",
+    "name": "Iaijutsu Stance",
+    "type": "effect",
+    "img": "icons/skills/melee/strike-blade-katana-red.webp",
+    "system": {
+        "description": {
+            "value": "<p>You may use Iaijutsu techniques. +1 circumstance damage on Sen-spending/building katana Strikes.</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 1
+        },
+        "traits": {
+            "value": [
+                "stance",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "start": {
+            "value": 0,
+            "initiative": null
+        },
+        "duration": {
+            "value": -1,
+            "unit": "unlimited",
+            "sustained": false,
+            "expiry": null
+        },
+        "tokenIcon": {
+            "show": true
+        },
+        "badge": null,
+        "context": null,
+        "rules": [
+            {
+                "key": "RollOption",
+                "domain": "all",
+                "option": "samurai:iaijutsu-stance"
+            },
+            {
+                "key": "FlatModifier",
+                "selector": "strike-damage",
+                "type": "circumstance",
+                "value": 1,
+                "predicate": [
+                    "samurai:iaijutsu-stance"
+                ]
+            }
+        ]
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {}
+}

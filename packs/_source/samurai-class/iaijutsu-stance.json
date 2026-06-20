@@ -1,0 +1,44 @@
+{
+    "_id": "fcddd34eea56dc4d",
+    "name": "Iaijutsu Stance",
+    "type": "feat",
+    "img": "icons/skills/melee/strike-blade-katana-red.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Stance.</strong> You sheathe your katana and adopt the drawing posture, ready to unleash a focused cut. While in this stance you may use @UUID[Compendium.samurai-pf2e.samurai-feats.Item.1b5853928044b494]{Iaijutsu} techniques (once you have that feat), and your katana Strikes that spend or build Sen gain a +1 circumstance bonus to damage rolls. Entering the stance is a single action; it lasts until you leave it or the encounter ends.</p><p><strong>Apply:</strong> @UUID[Compendium.samurai-pf2e.samurai-effects.Item.2537bcb531b87c27]{Enter Iaijutsu Stance}</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 2
+        },
+        "traits": {
+            "value": [
+                "stance",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "classfeature",
+        "actionType": {
+            "value": "action"
+        },
+        "actions": {
+            "value": 1
+        },
+        "prerequisites": {
+            "value": []
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": []
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {}
+}

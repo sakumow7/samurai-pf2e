@@ -1,0 +1,81 @@
+{
+    "_id": "dab2792bfe81eaf0",
+    "name": "Samurai Dedication",
+    "type": "feat",
+    "img": "icons/weapons/swords/katana-engraved-gold.webp",
+    "system": {
+        "description": {
+            "value": "<p>You have studied the iaijutsu arts of the distant East, channeling your blade-spirit into focused cuts. You become <strong>trained</strong> in the katana (gaining it if you lack access) and in your Samurai class DC (Key Ability: Strength or Dexterity).</p><p>You gain two resource gauges, tracked on your sheet (Attributes tab):</p><ul><li><strong>Sen</strong> (0&ndash;3): three blade-spirits built by your combo finishers and spent on @UUID[Compendium.samurai-pf2e.samurai-feats.Item.1b5853928044b494]{Iaijutsu} techniques.</li><li><strong>Kenki</strong> (0&ndash;10): a meter of martial momentum built by weaponskills and spent on @UUID[Compendium.samurai-pf2e.samurai-feats.Item.4a9249615fb606f1]{Hissatsu} arts.</li></ul><p>You gain the @UUID[Compendium.samurai-pf2e.samurai-class.Item.fcddd34eea56dc4d]{Iaijutsu Stance} action and the basic combo opener @UUID[Compendium.samurai-pf2e.samurai-class.Item.f22071cbcd7e8f6e]{Hakaze}, which builds Kenki and begins your Sen-building routes. You can use only Samurai actions for which you meet the requirements.</p><p><strong>Special</strong> You cannot select another dedication feat until you have gained two other feats with the Samurai archetype trait.</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 2
+        },
+        "traits": {
+            "value": [
+                "dedication",
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "passive"
+        },
+        "actions": {
+            "value": null
+        },
+        "prerequisites": {
+            "value": []
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": [
+            {
+                "key": "ActiveEffectLike",
+                "mode": "override",
+                "path": "system.resources.sen",
+                "value": {
+                    "value": 0,
+                    "max": 3
+                }
+            },
+            {
+                "key": "ActiveEffectLike",
+                "mode": "override",
+                "path": "system.resources.kenki",
+                "value": {
+                    "value": 0,
+                    "max": 10
+                }
+            },
+            {
+                "key": "MartialProficiency",
+                "label": "Katana (Samurai)",
+                "slug": "sam-katana",
+                "definition": [
+                    "item:base:katana"
+                ],
+                "value": 1
+            },
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-class.Item.fcddd34eea56dc4d"
+            },
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-class.Item.f22071cbcd7e8f6e"
+            }
+        ]
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {}
+}

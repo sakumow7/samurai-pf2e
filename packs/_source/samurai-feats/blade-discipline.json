@@ -1,0 +1,67 @@
+{
+    "_id": "3c22b0c9a52aa271",
+    "name": "Blade Discipline",
+    "type": "feat",
+    "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+    "system": {
+        "description": {
+            "value": "<p>You learn the flowing weaponskill routes that feed your gauges. You gain the following combo actions automatically:</p><p><strong>Kenki route:</strong> @UUID[Compendium.samurai-pf2e.samurai-class.Item.83a77f724d42cfdb]{Jinpu} &rarr; @UUID[Compendium.samurai-pf2e.samurai-class.Item.d5aae00a31dd5d31]{Gekko} (builds 1 Sen).</p><p><strong>Sen route:</strong> @UUID[Compendium.samurai-pf2e.samurai-class.Item.4f666afd3e8e4490]{Shifu} &rarr; @UUID[Compendium.samurai-pf2e.samurai-class.Item.e9de347a72ee4a8e]{Kasha} (builds 1 Sen).</p><p><strong>Thrust route:</strong> @UUID[Compendium.samurai-pf2e.samurai-class.Item.a7be126dcd2eae7f]{Yukikaze}, a single-action finisher off @UUID[Compendium.samurai-pf2e.samurai-class.Item.f22071cbcd7e8f6e]{Hakaze} that builds 1 Sen on its own.</p><p>Each finisher also grants Kenki. Bonus damage on these strikes scales with your level. These actions are added to your sheet automatically.</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 4
+        },
+        "traits": {
+            "value": [
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "passive"
+        },
+        "actions": {
+            "value": null
+        },
+        "prerequisites": {
+            "value": [
+                "@UUID[Compendium.samurai-pf2e.samurai-feats.Item.dab2792bfe81eaf0]{Samurai Dedication}"
+            ]
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": [
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-class.Item.83a77f724d42cfdb"
+            },
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-class.Item.d5aae00a31dd5d31"
+            },
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-class.Item.4f666afd3e8e4490"
+            },
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-class.Item.e9de347a72ee4a8e"
+            },
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-class.Item.a7be126dcd2eae7f"
+            }
+        ]
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {}
+}

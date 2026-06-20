@@ -1,0 +1,51 @@
+{
+    "_id": "342451d8cd83c496",
+    "name": "Hissatsu: Gyoten",
+    "type": "feat",
+    "img": "icons/skills/movement/figure-running-gray.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Cost</strong> 2 Kenki.</p><p>Dash forward on a surge of blade-spirit: Stride up to your Speed toward a target you can see, ending the movement adjacent to it if possible. This movement doesn't trigger reactions from the target.</p><p><strong>Kenki:</strong> Spend 2 (adjusted automatically when this is used).</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 4
+        },
+        "traits": {
+            "value": [
+                "move",
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "action"
+        },
+        "actions": {
+            "value": 1
+        },
+        "prerequisites": {
+            "value": [
+                "@UUID[Compendium.samurai-pf2e.samurai-feats.Item.dab2792bfe81eaf0]{Samurai Dedication}"
+            ]
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": []
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {
+        "samurai-pf2e": {
+            "kenki": -2
+        }
+    }
+}

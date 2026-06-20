@@ -1,0 +1,52 @@
+{
+    "_id": "2dcc9845a1b0b083",
+    "name": "Fuga",
+    "type": "feat",
+    "img": "icons/magic/air/wind-tornado-funnel-blue.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Requirements</strong> Wielding a katana.</p><p>Sweep your katana in a 10-foot emanation; each enemy takes one Strike's worth of damage (roll once). On a hit against at least one foe you gain 1 Kenki and the <em>Hakaze</em> combo effect, enabling your route finishers as area cuts.</p><p><strong>Kenki:</strong> Gain 1 (adjusted automatically when this is used).</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 6
+        },
+        "traits": {
+            "value": [
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "classfeature",
+        "actionType": {
+            "value": "action"
+        },
+        "actions": {
+            "value": 1
+        },
+        "prerequisites": {
+            "value": []
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": [
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-effects.Item.db2fc502cae6e711"
+            }
+        ]
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {
+        "samurai-pf2e": {
+            "kenki": 1
+        }
+    }
+}

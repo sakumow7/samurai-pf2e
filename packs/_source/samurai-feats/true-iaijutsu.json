@@ -1,0 +1,46 @@
+{
+    "_id": "585fea9258555e22",
+    "name": "True Iaijutsu",
+    "type": "feat",
+    "img": "icons/magic/light/explosion-star-glow-yellow.webp",
+    "system": {
+        "description": {
+            "value": "<p>Your draw has reached its ultimate form. When you use @UUID[Compendium.samurai-pf2e.samurai-class.Item.378d21e597c0b0e5]{Midare Setsugekka}, it gains a <strong>+6d8</strong> bonus instead of +4d8, and after resolving it you <strong>build 1 Sen</strong>. Your perfect cut sows the seed of the next.</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 18
+        },
+        "traits": {
+            "value": [
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "passive"
+        },
+        "actions": {
+            "value": null
+        },
+        "prerequisites": {
+            "value": [
+                "@UUID[Compendium.samurai-pf2e.samurai-feats.Item.dab2792bfe81eaf0]{Samurai Dedication}"
+            ]
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": []
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {}
+}

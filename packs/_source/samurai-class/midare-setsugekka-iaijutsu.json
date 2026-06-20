@@ -1,0 +1,47 @@
+{
+    "_id": "378d21e597c0b0e5",
+    "name": "Midare Setsugekka (Iaijutsu)",
+    "type": "feat",
+    "img": "icons/magic/water/snowflake-ice-blue-white.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Cost</strong> 3 Sen. <strong>Requirements</strong> Iaijutsu Stance.</p><p>Snow, moon, and flower in one perfect draw &mdash; the Samurai's signature cut. Make a katana Strike with a <strong>+4d8</strong> bonus that is <strong>automatically a critical hit on a successful Strike</strong> against a flat-footed/off-guard target. Otherwise it deals its bonus damage as normal on a hit.</p><p><strong>Damage:</strong> @Damage[4d8[slashing]]</p><p><strong>Sen:</strong> Spend 3 (adjusted automatically when this is used).</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 6
+        },
+        "traits": {
+            "value": [
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "classfeature",
+        "actionType": {
+            "value": "action"
+        },
+        "actions": {
+            "value": 2
+        },
+        "prerequisites": {
+            "value": []
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": []
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {
+        "samurai-pf2e": {
+            "sen": -3
+        }
+    }
+}

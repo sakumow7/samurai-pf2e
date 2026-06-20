@@ -1,0 +1,55 @@
+{
+    "_id": "e1e2accaea3d2cb2",
+    "name": "Ogi Namikiri",
+    "type": "feat",
+    "img": "icons/magic/air/wind-tornado-funnel-blue.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Cost</strong> 3 Sen. <strong>Requirements</strong> @UUID[Compendium.samurai-pf2e.samurai-class.Item.fcddd34eea56dc4d]{Iaijutsu Stance}.</p><p>A wave-cleaving secret art. Make a katana Strike against a target and all enemies in a 30-foot line behind it with a <strong>+5d8</strong> bonus (secondary targets take half; basic Reflex save vs. your class DC). You gain <em>Ready: Kaeshi</em>, enabling @UUID[Compendium.samurai-pf2e.samurai-feats.Item.6ce8963efc76c7eb]{Kaeshi: Namikiri}.</p><p><strong>Damage:</strong> @Damage[5d8[slashing]] &mdash; @Check[type:reflex|dc:resolve(@actor.attributes.classDC.value)|basic:true]</p><p><strong>Sen:</strong> Spend 3 (adjusted automatically when this is used).</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 12
+        },
+        "traits": {
+            "value": [
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "action"
+        },
+        "actions": {
+            "value": 2
+        },
+        "prerequisites": {
+            "value": [
+                "@UUID[Compendium.samurai-pf2e.samurai-feats.Item.dab2792bfe81eaf0]{Samurai Dedication}"
+            ]
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": [
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-effects.Item.ba2b1bb81dd4df34"
+            }
+        ]
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {
+        "samurai-pf2e": {
+            "sen": -3
+        }
+    }
+}

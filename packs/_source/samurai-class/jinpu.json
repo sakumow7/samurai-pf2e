@@ -1,0 +1,56 @@
+{
+    "_id": "83a77f724d42cfdb",
+    "name": "Jinpu",
+    "type": "feat",
+    "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Requirements</strong> The <em>Hakaze</em> combo effect.</p><p>Make a katana Strike. <strong>Combo bonus:</strong> on a hit, deal bonus slashing damage (<strong>1d6, +1d6 at 10th and 16th</strong>), gain 1 Kenki, and gain a +1 status bonus to damage rolls for 1 minute (the Jinpu fury). You gain the <em>Jinpu</em> effect, enabling @UUID[Compendium.samurai-pf2e.samurai-class.Item.d5aae00a31dd5d31]{Gekko}.</p><p><strong>Damage:</strong> @Damage[(1+floor((@actor.level-4)/6))d6[slashing]]</p><p><strong>Kenki:</strong> Gain 1 (adjusted automatically when this is used).</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 4
+        },
+        "traits": {
+            "value": [
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "classfeature",
+        "actionType": {
+            "value": "action"
+        },
+        "actions": {
+            "value": 1
+        },
+        "prerequisites": {
+            "value": []
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": [
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-effects.Item.041bd6e1cbd9877b"
+            },
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-effects.Item.3900bb0acf96a9c9"
+            }
+        ]
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {
+        "samurai-pf2e": {
+            "kenki": 1
+        }
+    }
+}

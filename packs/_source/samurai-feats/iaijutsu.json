@@ -1,0 +1,59 @@
+{
+    "_id": "1b5853928044b494",
+    "name": "Iaijutsu",
+    "type": "feat",
+    "img": "icons/magic/light/explosion-star-glow-yellow.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Requirements</strong> You are in @UUID[Compendium.samurai-pf2e.samurai-class.Item.fcddd34eea56dc4d]{Iaijutsu Stance}.</p><p>You unleash a focused drawn cut, spending Sen for an explosive technique. You gain all three Iaijutsu, each usable when you hold the required Sen:</p><ul><li><strong>1 Sen &mdash;</strong> @UUID[Compendium.samurai-pf2e.samurai-class.Item.0e6c10287bb906dd]{Higanbana}: a bleeding cut (persistent).</li><li><strong>2 Sen &mdash;</strong> @UUID[Compendium.samurai-pf2e.samurai-class.Item.df3f5a03b8dc248c]{Tenka Goken}: a sweeping area cut.</li><li><strong>3 Sen &mdash;</strong> @UUID[Compendium.samurai-pf2e.samurai-class.Item.378d21e597c0b0e5]{Midare Setsugekka}: a single-target burst, the signature finisher.</li></ul><p>Spending Sen empties only the amount the technique costs. These actions are added to your sheet automatically.</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 6
+        },
+        "traits": {
+            "value": [
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "passive"
+        },
+        "actions": {
+            "value": null
+        },
+        "prerequisites": {
+            "value": [
+                "@UUID[Compendium.samurai-pf2e.samurai-feats.Item.dab2792bfe81eaf0]{Samurai Dedication}"
+            ]
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": [
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-class.Item.0e6c10287bb906dd"
+            },
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-class.Item.df3f5a03b8dc248c"
+            },
+            {
+                "key": "GrantItem",
+                "uuid": "Compendium.samurai-pf2e.samurai-class.Item.378d21e597c0b0e5"
+            }
+        ]
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {}
+}

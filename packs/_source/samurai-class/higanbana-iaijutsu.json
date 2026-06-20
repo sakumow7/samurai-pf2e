@@ -1,0 +1,47 @@
+{
+    "_id": "0e6c10287bb906dd",
+    "name": "Higanbana (Iaijutsu)",
+    "type": "feat",
+    "img": "icons/magic/nature/plant-vines-flowers-red.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Cost</strong> 1 Sen. <strong>Requirements</strong> Iaijutsu Stance.</p><p>A single drawn cut that leaves a blooming wound. Make a katana Strike with a <strong>+1d6</strong> bonus; on a hit the target also takes persistent bleed damage (<strong>1d8 per 4 levels, minimum 1d8</strong>) for 3 rounds.</p><p><strong>Damage:</strong> @Damage[1d6[slashing]]</p><p><strong>Persistent:</strong> @Damage[((max(1,ceil(@actor.level/4)))d8[persistent,bleed])]</p><p><strong>Sen:</strong> Spend 1 (adjusted automatically when this is used).</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 6
+        },
+        "traits": {
+            "value": [
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "classfeature",
+        "actionType": {
+            "value": "action"
+        },
+        "actions": {
+            "value": 2
+        },
+        "prerequisites": {
+            "value": []
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": []
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {
+        "samurai-pf2e": {
+            "sen": -1
+        }
+    }
+}

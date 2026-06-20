@@ -1,0 +1,50 @@
+{
+    "_id": "b214cf4688e8e04c",
+    "name": "Hissatsu: Guren",
+    "type": "feat",
+    "img": "icons/magic/fire/flame-burning-creature-skeleton.webp",
+    "system": {
+        "description": {
+            "value": "<p><strong>Cost</strong> 6 Kenki.</p><p>A roaring line of crimson blade-spirit. Enemies in a 30-foot line take slashing damage (<strong>1d8 per 2 levels</strong>); basic Reflex save vs. your class DC. The area counterpart to @UUID[Compendium.samurai-pf2e.samurai-feats.Item.0d057ea6181245a3]{Hissatsu: Senei}.</p><p><strong>Damage:</strong> @Damage[(ceil(@actor.level/2))d8[slashing]] &mdash; @Check[type:reflex|dc:resolve(@actor.attributes.classDC.value)|basic:true]</p><p><strong>Kenki:</strong> Spend 6 (adjusted automatically when this is used).</p>",
+            "gm": ""
+        },
+        "level": {
+            "value": 12
+        },
+        "traits": {
+            "value": [
+                "archetype",
+                "samurai"
+            ],
+            "rarity": "common"
+        },
+        "category": "class",
+        "actionType": {
+            "value": "action"
+        },
+        "actions": {
+            "value": 1
+        },
+        "prerequisites": {
+            "value": [
+                "@UUID[Compendium.samurai-pf2e.samurai-feats.Item.dab2792bfe81eaf0]{Samurai Dedication}"
+            ]
+        },
+        "publication": {
+            "license": "OGL",
+            "remaster": true,
+            "title": "FFXIV Samurai (homebrew)"
+        },
+        "rules": []
+    },
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+        "default": 0
+    },
+    "flags": {
+        "samurai-pf2e": {
+            "kenki": -6
+        }
+    }
+}
